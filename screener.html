@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- WR SCREENER — open-source reference implementation (from workrequirements.dc.gov, v41 engine, multi-file layout) -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ADAPT: page title shown in the browser tab. -->
+<title>Work Requirements Screener &mdash; Reference Implementation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/screener.css">
+
+
+</head>
+<body>
+
+<header class="oss-head">
+  <div class="wrap">
+    <span class="oss-title">Work Requirements Screener</span>
+    <span class="oss-sub">Open-source reference implementation &mdash; District of Columbia question set</span>
+  </div>
+</header>
+
+<section class="wrap" id="screener">
+  <div class="panel">
+    <h2 class="section-title">Check What Applies to You</h2>
+    <p class="screener-sub">Please answer the questions below to see how work requirements impact you. Your answers are not saved or sent anywhere.</p>
+<div id="sq-app"></div>
+    <!-- ADAPT: Replace the number and name with YOUR agency's helpline before deploying. -->
+    <noscript><p>This tool requires JavaScript. For help understanding how the requirements apply to you, call our Call Center at (XXX) XXX-XXXX.</p></noscript>
+  </div>
+</section>
+
+<p class="oss-foot">Reference implementation of the benefits work-requirements screener from
+<a href="https://workrequirements.dc.gov">workrequirements.dc.gov</a>. Answers are processed entirely in the browser and are never stored or transmitted.</p>
+
+<!-- Load order matters: rules -> questions -> card text -> engine. -->
+<script src="js/logic.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/results.js"></script>
+<script src="js/ui.js"></script>
+
+</body>
+</html>
